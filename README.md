@@ -42,3 +42,4 @@ The released BPS checks the entire source file. Applying it to an already modifi
 
 The build uses labels and data layout from the [Bucky Oâ€™Hare disassembly](https://github.com/Yoshimaster96/bucky-disasm).
 
+See the [legal notice](LEGAL.md).
