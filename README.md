@@ -20,9 +20,9 @@ The v1.2 ROM uses the same 256 KiB MMC3 CHR layout as v1.1. Physical hardware an
 Headless FCEU in WSL replayed a continuous Normal-mode clear of all three rooms after full blackout with no deaths. The comparison uses identical controller inputs on v1.1 and v1.2. It includes a deliberate 96-frame wait in Act 7 to give the moving light time to sweep across the landing. Wider coverage was clearest at selected Act 7 and Act 8 landings. The platform can still be dark when the light passes elsewhere. Separate cold-boot controller replays of v1.2 reached the ending in Normal and Hard. [Genisto’s Normal recording](https://tasvideos.org/472M), [AnS’s Hard recording](https://tasvideos.org/991M)
 
 - [v1.1 and v1.2 side-by-side video](https://github.com/RetchERez/bucky-ohare-nes-readability/releases/download/v1.2/salvage-chute-side-by-side.mp4), 15.3 seconds at 30 fps, covering all three clears from the moving-light phase through each exit.
-- [v1.2 gameplay GIF](https://github.com/RetchERez/bucky-ohare-nes-readability/releases/download/v1.2/salvage-chute-v1.2.gif), 12 seconds at 15 fps and 512 × 480. It samples every other frame of a 30 fps capture.
+- [v1.2 gameplay GIF](https://github.com/RetchERez/bucky-ohare-nes-readability/releases/download/v1.2/bucky-ohare-v1.2-gameplay.gif) features Red Planet’s lava chase, Blue Planet’s ice snake, Yellow Planet’s asteroid field, Salvage Chute’s round spotlight, and the Escape transport. It runs for 12 seconds at 15 fps and 512 × 480, sampling every other frame of a 30 fps capture.
 
-![v1.2 gameplay from Salvage Chute Acts 6–8](https://github.com/RetchERez/bucky-ohare-nes-readability/releases/download/v1.2/salvage-chute-v1.2.gif)
+![v1.2 gameplay across five areas](https://github.com/RetchERez/bucky-ohare-nes-readability/releases/download/v1.2/bucky-ohare-v1.2-gameplay.gif)
 
 | Stage | v1.2 screenshots |
 |---|---|
