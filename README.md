@@ -1,6 +1,6 @@
-# Bucky O’Hare Redone v1.5
+# Bucky O’Hare Fixes v1.5
 
-[Download the v1.5 BPS](https://github.com/RetchERez/bucky-ohare-nes-readability/releases/download/v1.5/bucky-ohare-redone-v1.5.bps)
+[Download the v1.5 BPS](https://github.com/RetchERez/bucky-ohare-nes-fixes/releases/download/v1.5/bucky-ohare-fixes-v1.5.bps)
 
 Apply the patch to a clean **Bucky O’Hare (USA)** NES ROM with CRC32 `5A270BA6`. The patched ROM has CRC32 `263E81E5` and SHA-256 `97411427103a2489e504a291ecfd3f2a11551106b453bbf0e8ba7d1172802bc1`.
 
@@ -16,9 +16,11 @@ Headless Linux emulators in WSL verified all five crew members in the three Blue
 
 The 12-second, 15 fps GIF shows the Red Planet lava warning, Blue Planet character swaps and ice chips, Yellow Planet, Salvage Chute, and Escape at 512 × 480.
 
-![Gameplay across five areas](https://github.com/RetchERez/bucky-ohare-nes-readability/releases/download/v1.5/bucky-ohare-redone-v1.5-gameplay.gif)
+![Gameplay across five areas](https://github.com/RetchERez/bucky-ohare-nes-fixes/releases/download/v1.5/bucky-ohare-fixes-v1.5-gameplay.gif)
 
-[Ice chips before and after](https://github.com/RetchERez/bucky-ohare-nes-readability/releases/download/v1.5/blue-planet-ice-chip-comparison.png) · [All five crew members](https://github.com/RetchERez/bucky-ohare-nes-readability/releases/download/v1.5/blue-planet-all-five-characters.png) · [Blue Planet gameplay screenshot](https://github.com/RetchERez/bucky-ohare-nes-readability/releases/download/v1.5/blue-planet-ice-chips.png)
+[Ice chips before and after](https://github.com/RetchERez/bucky-ohare-nes-fixes/releases/download/v1.5/blue-planet-ice-chip-comparison.png) · [All five crew members](https://github.com/RetchERez/bucky-ohare-nes-fixes/releases/download/v1.5/blue-planet-all-five-characters.png) · [Blue Planet gameplay screenshot](https://github.com/RetchERez/bucky-ohare-nes-fixes/releases/download/v1.5/blue-planet-ice-chips.png)
+
+[Original NES vs. Fixes v1.5 in Mesen](https://github.com/RetchERez/bucky-ohare-nes-fixes/releases/download/v1.5/mesen-original-vs-fixes-v1.5.gif) · [Ice chips and pickup close-up](https://github.com/RetchERez/bucky-ohare-nes-fixes/releases/download/v1.5/mesen-ice-chips-and-pickup-comparison.png)
 
 ## ROM hack compatibility
 
